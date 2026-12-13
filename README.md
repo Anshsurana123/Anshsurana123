@@ -1,453 +1,66 @@
-<div align="center">
+# Ansh Surana
 
-# ⚡ ANSH SURANA
+**Systems, AI Infrastructure & Security Engineering** — India
 
-### `AI Systems` · `Infrastructure` · `Security` · `Edge AI`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=I+build+systems%2C+not+just+demos.;I+like+breaking+my+own+software.;AI+%C3%97+Infrastructure+%C3%97+Security+%C3%97+Automation;Build.+Measure.+Break.+Fix.+Ship." />
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Anshsurana123-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Anshsurana123)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/ansh-surana-884752305/)
-[![Email](https://img.shields.io/badge/Email-anshsuran01%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:anshsuran01@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://anshsurana.vercel.app/)
-
-<img src="https://komarev.com/ghpvc/?username=Anshsurana123&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" />
-
-</div>
+[Portfolio](https://anshsurana.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ansh-surana-884752305/) · [Email](mailto:anshsuran01@gmail.com)
 
 ---
 
-<div align="center">
+I build low-level infrastructure and applied AI systems from first principles — vector storage engines and lossless compressors in **Rust**, security gateways in **Go**, low-latency retrieval pipelines in **Python**, and on-device assistants in **Kotlin**.
 
-> **I don't just use abstractions.**
->
-> **Sometimes I build what's underneath them.**
+### Selected Systems
 
-</div>
+#### [vector-db-from-scratch](https://github.com/Anshsurana123/vector-db-from-scratch) · `Rust` `Axum`
+Embedded and RESTful vector database implemented from scratch.
+- HNSW approximate nearest-neighbor search, product quantization (PQ), and structured metadata filtering
+- Append-only Write-Ahead Log (WAL) with CRC32 framing, atomic snapshots, tombstones/compaction, and crash recovery
 
----
+#### [Kolmogorov-compression](https://github.com/Anshsurana123/Kolmogorov-compression) · `Rust` `WebAssembly` `Python`
+81.7 KiB `#![no_std]` lossless compressor/decompressor targeting both WebAssembly and native runtimes.
+- Combines format-aware structural lifting, FLAC/WavPack-style predictive DSP residual coding, and sandboxed MDL program synthesis (`KolVM` v0.3)
+- Zero-cost vectorized SyGuS discovers closed-form laws in `< 75 ms`, beating `zstd -19` by up to `27.85x` on structured algorithmic telemetry
 
-## 🧠 `$ whoami`
+#### [Bitfrost](https://github.com/Anshsurana123/Bitfrost) · `Go` `Next.js` `Supabase`
+Multi-tenant AI/API security gateway sitting transparently in front of upstream LLM providers.
+- Canonical HMAC-SHA256 request signing, timestamp/replay protection, and per-tenant isolation
+- In-memory semantic caching and tenant-isolated WebSocket telemetry
 
-```text
-┌─────────────────────────────────────────────────────────┐
-│                                                         │
-│  ANSH SURANA                                            │
-│                                                         │
-│  ▸ AI systems                                           │
-│  ▸ Retrieval & ranking                                  │
-│  ▸ Backend infrastructure                               │
-│  ▸ Security engineering                                 │
-│  ▸ Edge / Android AI                                    │
-│  ▸ Developer tooling                                    │
-│                                                         │
-│  Current loop:                                          │
-│                                                         │
-│       BUILD → MEASURE → BREAK → FIX → SHIP             │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
-```
+#### [RAGINGOA](https://github.com/Anshsurana123/RAGINGOA) · `Python` `FAISS` `Docker`
+Voice-enabled multilingual Indic RAG (English, Hindi, Marathi) engineered around strict latency budgets.
+- **0.68 ms P50** FAISS HNSW search and **17.04 ms P50** end-to-end retrieval across 148,854 vectors (**98.0% Recall@1**)
+- Multi-tier safety guardrails and 104 automated unit, integration, and adversarial prompt-injection tests
 
-I like working on the layer where things stop being magic and start becoming engineering.
+#### [jagrut](https://github.com/Anshsurana123/jagrut) · `Kotlin` `Android` `ONNX Runtime`
+Offline-capable English/Hindi & Hinglish Android voice assistant wired directly into OS internals.
+- On-device ONNX wake-word pipeline (`16 kHz` PCM → mel spectrogram → embedding → wake-word model)
+- Deterministic command routing, `AccessibilityService` UI macro automation, and policy-gated cloud AI fallback
 
-Vector indexes.
-Retrieval pipelines.
-Authentication protocols.
-Agent execution.
-Android internals.
-Real-time systems.
-
-Basically:
-
-**if something interesting is happening underneath the API, I probably want to know how it works.**
+#### [job-recruitment](https://github.com/Anshsurana123/job-recruitment) · `Python` `Information Retrieval`
+Deterministic multi-stage candidate retrieval and ranking pipeline built for strict CPU-only constraints (100k+ corpus, `<= 5 min`, `<= 16 GB RAM`, zero external API calls).
+- Funnel combining field-weighted BM25F, `bge-small-en-v1.5` dense embeddings, calibrated fit/anti-honeypot heuristics, and `ms-marco-MiniLM-L-6-v2` cross-encoder reranking
 
 ---
 
-# 🚀 Things I've Built
+### More Shipped Projects
 
-<div align="center">
-
-### 🧠 SYSTEMS
-
-**`vector-db-from-scratch`**
-
-### ⚡ AI
-
-**`RAGINGOA`**
-
-### 🔐 SECURITY
-
-**`Bitfrost`**
-
-### 📱 EDGE
-
-**`Jagrut`**
-
-### 🔎 INTELLIGENCE
-
-**`Sentinel`**
-
-### 🎯 RANKING
-
-**`Job Recruitment`**
-
-</div>
+| Project | Stack | Summary |
+|---|---|---|
+| [veinpay](https://github.com/Anshsurana123/veinpay) | `TypeScript` `Next.js` `TigerGraph` | Zero-doxx cross-chain Web3 payment links with a pre-sign graph firewall blocking drainer and Sybil funds before signing |
+| [TerraLoop](https://github.com/Anshsurana123/nasa-farm-hackathon) | `Python` `Next.js` `MapLibre` | NASA Space Apps adaptive crop-rotation platform fusing satellite observations (GRACE-FO, SMAP, GPM, HLS 30m) with biophysical simulation (124 offline tests) |
+| [sentinel](https://github.com/Anshsurana123/sentinel) | `Next.js` `React` `Supabase` | Academic claim lineage engine with character-exact PDF citations, citation graphs, revision schedules, and interactive physics simulations |
+| [HH-FaceChain](https://github.com/Anshsurana123/HHGOA-FACE-SCAN) | `Python` `InsightFace` `Polygon` | Facial embedding verification (`buffalo_l`), reverse-image social discovery, and tamper-evident on-chain provenance anchoring |
+| [Sync Suite](https://github.com/Anshsurana123/collaborative-workspace) | `JavaScript` `Yjs` `WebSockets` | Real-time multiplayer workspace unifying rich-text docs, an infinite whiteboard, Kanban boards, and spreadsheets via CRDTs |
 
 ---
 
-# 🧠 `vector-db-from-scratch`
+### Technical Stack
 
-### A vector database built from scratch in Rust.
-
-**HNSW · WAL · Snapshots · Recovery · PQ · Filtering · Concurrency**
-
-This is probably the project that best represents how I like to build.
-
-Instead of wrapping an existing vector database, I implemented the machinery underneath it.
-
-```text
-                    ┌───────────────┐
-                    │    Client     │
-                    └───────┬───────┘
-                            │
-                            ▼
-                    ┌───────────────┐
-                    │   API Layer   │
-                    └───────┬───────┘
-                            │
-                 ┌──────────┴──────────┐
-                 ▼                     ▼
-          ┌──────────────┐      ┌──────────────┐
-          │ HNSW Search  │      │   Filtering  │
-          └──────┬───────┘      └──────┬───────┘
-                 │                     │
-                 └──────────┬──────────┘
-                            ▼
-                    ┌───────────────┐
-                    │ Vector Store  │
-                    └───────┬───────┘
-                            │
-                  ┌─────────┴─────────┐
-                  ▼                   ▼
-             ┌────────┐          ┌──────────┐
-             │  WAL   │          │ Snapshot │
-             └────┬───┘          └─────┬────┘
-                  └─────────┬──────────┘
-                            ▼
-                       Crash Recovery
-```
-
-### What makes it interesting
-
-* HNSW approximate nearest-neighbor search
-* optimized distance calculations
-* metadata filtering
-* tombstones and compaction
-* product quantization
-* WAL persistence
-* snapshot recovery
-* concurrent read/write workloads
-* actual recall and latency gates
-* crash-recovery testing
-
-`Rust` `HNSW` `WAL` `PQ` `Concurrency`
+| Area | Tools |
+|---|---|
+| **Systems & Backend** | Rust, Go, Python, WebAssembly, Axum, Node.js, PostgreSQL, Supabase, Docker |
+| **AI, Search & Edge** | FAISS, ONNX Runtime, BM25, Bi-Encoders / Cross-Encoders, InsightFace, Android SDK, Kotlin |
+| **Web & Realtime** | TypeScript, Next.js, React, Tailwind CSS, Yjs CRDTs, WebSockets, MapLibre |
 
 ---
 
-# ⚡ `RAGINGOA`
-
-### Retrieval engineering, not “just another RAG app.”
-
-**FAISS HNSW · Embeddings · Reranking · Guardrails · Multilingual · STT**
-
-The pipeline is designed around measurable retrieval latency and layered safety rather than a single `retrieve → prompt → answer` call.
-
-```text
-Input
-  │
-  ▼
-Language / STT
-  │
-  ▼
-Guardrails
-  │
-  ▼
-Embedding
-  │
-  ▼
-FAISS HNSW
-  │
-  ▼
-Hybrid Retrieval
-  │
-  ▼
-Reranking
-  │
-  ▼
-Evidence
-  │
-  ▼
-Generation
-  │
-  ▼
-Post-check
-  │
-  ▼
-Response
-```
-
-The repository includes reproducible retrieval benchmark artifacts with measured latency breakdowns and percentile statistics.
-
-`Python` `FAISS` `HNSW` `Embeddings` `Reranking`
-
----
-
-# 🔐 `Bitfrost`
-
-### An AI/API gateway built around identity, request protection and reliability.
-
-**HMAC · Replay Protection · Rate Limiting · Circuit Breaker · Cache · Telemetry**
-
-The interesting part isn't forwarding an API request.
-
-It's everything that can go wrong around one.
-
-```text
-Client
-  │
-  ▼
-Identity
-  │
-  ├── HMAC
-  ├── Timestamp
-  ├── Replay Protection
-  └── Tenant Validation
-           │
-           ▼
-      Policy Layer
-           │
-      ┌────┴────┐
-      ▼         ▼
-    Cache    Upstream
-      │         │
-      └────┬────┘
-           ▼
-       Telemetry
-```
-
-`Go` `HMAC-SHA256` `Supabase` `WebSockets` `Gateway`
-
----
-
-# 📱 `Jagrut`
-
-### An Android assistant that actually touches the operating system.
-
-**Wake Word · ONNX/TFLite · Hinglish · Accessibility · Camera2 · Automation**
-
-Instead of stopping at conversational AI, Jagrut connects language understanding to real Android capabilities.
-
-```text
-Voice
-  │
-  ▼
-Wake Word
-  │
-  ▼
-STT
-  │
-  ▼
-Command Parser
-  │
-  ├───────────────┐
-  ▼               ▼
-Local Action    AI Planner
-  │               │
-  └───────┬───────┘
-          ▼
-    Action Validation
-          │
-          ▼
- Android Execution
-```
-
-Built around Android internals such as `AccessibilityService`, Camera2, and on-device model runtimes.
-
-`Kotlin` `Android` `ONNX Runtime` `AccessibilityService` `Camera2`
-
----
-
-# 🔎 `Sentinel`
-
-### Academic intelligence + claim lineage.
-
-Sentinel combines academic document processing with a structured claim relationship model.
-
-The interesting bit isn't simply generating an answer.
-
-It's being able to reason about:
-
-**Where did this claim come from?**
-**What supports it?**
-**What depends on it?**
-**What is connected to it?**
-
-```text
-Source
-  │
-  ▼
-Document
-  │
-  ▼
-Claim
-  │
- ┌┴─────────────┐
- ▼              ▼
-Parent        Children
- │              │
- └──────┬───────┘
-        ▼
-   Evidence Graph
-```
-
-`Next.js` `React` `Prisma` `Supabase` `Gemini`
-
----
-
-# 🎯 `Job Recruitment`
-
-### Hybrid retrieval + deterministic ranking + reranking.
-
-Rather than asking an LLM to simply “score this candidate,” the system separates retrieval and ranking into distinct stages.
-
-```text
-Candidate
-   │
-   ├───────────────┐
-   ▼               ▼
-Lexical         Semantic
-Retrieval       Retrieval
-   │               │
-   └───────┬───────┘
-           ▼
-      Hybrid Score
-           │
-           ▼
-   Deterministic Rules
-           │
-           ▼
-    Cross-Encoder
-           │
-           ▼
-      Final Ranking
-```
-
-`Python` `BM25` `Embeddings` `Cross-Encoder` `Docker`
-
----
-
-# 🧪 The Rest of the Lab
-
-Not every experiment deserves a giant section.
-
-But they're here:
-
-| Project                                                                              | What it explores                                                     |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| [Collaborative Workspace](https://github.com/Anshsurana123/collaborative-workspace)  | Real-time collaboration, synchronization, whiteboards & shared state |
-| [DevLens](https://github.com/Anshsurana123/dev-lens-IBM-BOB)                         | AI-assisted repository analysis and developer tooling                |
-| [ChronoGuard](https://github.com/Anshsurana123/ChronoGuard)                          | Computer vision, tracking, privacy filtering & real-time events      |
-| [Sark Pharma Tech Services](https://github.com/Anshsurana123/sarkpharmatechservices) | Deployed full-stack product                                          |
-
----
-
-# 🧰 Stack
-
-<div align="center">
-
-### Languages
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
-
-### AI / Systems
-
-![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge\&logo=onnx\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
-### Web / Infrastructure
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
-
-</div>
-
----
-
-# ⚙️ Current Operating System
-
-```text
-┌────────────────────────────────────────────────────────┐
-│                                                        │
-│  BUILD                                                │
-│      ↓                                                 │
-│  MEASURE                                               │
-│      ↓                                                 │
-│  FIND THE UGLY EDGE CASE                               │
-│      ↓                                                 │
-│  BREAK IT                                               │
-│      ↓                                                 │
-│  FIX IT                                                 │
-│      ↓                                                 │
-│  SHIP                                                   │
-│      ↺                                                 │
-│                                                        │
-└────────────────────────────────────────────────────────┘
-```
-
-I genuinely enjoy the part where the happy-path demo stops working.
-
-That's usually where the interesting engineering starts.
-
----
-
-# 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Anshsurana123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshsurana123&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Anshsurana123/Anshsurana123/output/github-contribution-grid-snake.svg" />
-
-</div>
-
----
-
-<div align="center">
-
-### `some people collect tabs. I collect unfinished systems.`
-
-<br>
-
-**Build something weird.**
-
-</div>
+*Open to collaborating on AI infrastructure, retrieval/storage engines, and security tooling — reach out at [anshsuran01@gmail.com](mailto:anshsuran01@gmail.com).*
